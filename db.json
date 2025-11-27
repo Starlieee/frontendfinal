@@ -1,0 +1,99 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "type": "income",
+      "category": "Salary",
+      "amount": 5000000,
+      "description": "Monthly salary payment",
+      "date": "2024-11-01",
+      "createdAt": "2024-11-01T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "type": "expense",
+      "category": "Food",
+      "amount": 250000,
+      "description": "Grocery shopping at supermarket",
+      "date": "2024-11-05",
+      "createdAt": "2024-11-05T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "type": "expense",
+      "category": "Transport",
+      "amount": 150000,
+      "description": "Fuel and parking",
+      "date": "2024-11-08",
+      "createdAt": "2024-11-08T15:20:00.000Z"
+    },
+    {
+      "id": 4,
+      "type": "savings",
+      "category": "Investment",
+      "amount": 1000000,
+      "description": "Monthly investment fund",
+      "date": "2024-11-10",
+      "createdAt": "2024-11-10T09:00:00.000Z"
+    },
+    {
+      "type": "expense",
+      "category": "Entertainment",
+      "amount": 298000,
+      "description": "Movie and dinner",
+      "date": "2024-11-12",
+      "id": 5
+    },
+    {
+      "id": 6,
+      "type": "income",
+      "category": "Freelance",
+      "amount": 2000000,
+      "description": "Web development project",
+      "date": "2024-11-15",
+      "createdAt": "2024-11-15T14:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "type": "expense",
+      "category": "Shopping",
+      "amount": 500000,
+      "description": "New clothes and shoes",
+      "date": "2024-11-16",
+      "createdAt": "2024-11-16T11:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "type": "expense",
+      "category": "Bills",
+      "amount": 400000,
+      "description": "Electricity and water bill",
+      "date": "2024-11-18",
+      "createdAt": "2024-11-18T08:00:00.000Z"
+    },
+    {
+      "type": "expense",
+      "category": "Food",
+      "amount": 190000,
+      "description": "makan",
+      "date": "2025-11-27",
+      "id": 9
+    },
+    {
+      "type": "expense",
+      "category": "Food",
+      "amount": 190000,
+      "description": "makan",
+      "date": "2025-11-27",
+      "id": 10
+    },
+    {
+      "type": "expense",
+      "category": "Shopping",
+      "amount": 100000,
+      "description": "baju",
+      "date": "2025-11-27",
+      "id": 11
+    }
+  ]
+}
